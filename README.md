@@ -1,25 +1,3 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1B365D,55:2563EB,100:0EA5E9&height=175&section=header&text=Jirameth%20Juikumjorn&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20@%20RMUTT&descSize=16&descAlignY=60&animation=fadeIn" alt="Jirameth Juikumjorn Banner" />
-
-<p>
-  <a href="mailto:jirameth.juikumjorn@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-jirameth.juikumjorn@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Jirameth26">
-    <img src="https://img.shields.io/badge/GitHub-Jirameth26-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <!-- Uncomment once your Web Portfolio is live
-  <a href="https://Jirameth26.github.io">
-    <img src="https://img.shields.io/badge/Portfolio-Jirameth26.github.io-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  -->
-</p>
-
-</div>
-
----
-
 ### 👋 About Me
 
 Third-year Computer Science student at **Rajamangala University of Technology Thanyaburi (RMUTT)** focused on **training machine learning models**, working with real-world data, system design, and building practical software applications.
@@ -69,7 +47,3 @@ Third-year Computer Science student at **Rajamangala University of Technology Th
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git%20%2F%20GitHub-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS%20(Foundations)-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=black)
-
-<br />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,45:2563EB,100:1B365D&height=80&section=footer" alt="Footer Wave" />
