@@ -2,7 +2,7 @@
 
 # Hi, I'm Jirameth Juikumjorn 👋
 
-**Computer Science Student @ RMUTT** · **Machine Learning & Software Development**
+**Computer Science Student @ RMUTT**
 
 <p>
   <a href="mailto:jirameth.juikumjorn@gmail.com">
@@ -71,12 +71,3 @@ Third-year Computer Science student at **Rajamangala University of Technology Th
 ![SQLite](https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git%20%2F%20GitHub-334155?style=flat-square&logo=github&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS%20(Foundations)-334155?style=flat-square&logo=amazonwebservices&logoColor=white)
-
----
-
-### GitHub Overview
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jirameth26&show_icons=true&theme=transparent&title_color=1B365D&icon_color=1B365D&text_color=6E7781&border_color=D0D7DE" alt="Jirameth26 GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jirameth26&layout=compact&theme=transparent&title_color=1B365D&text_color=6E7781&border_color=D0D7DE" alt="Top Languages" />
-</div>
