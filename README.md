@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1400&color=2563EB&vCenter=true&width=600&height=42&lines=Hi%2C+I'm+Jirameth+Juikumjorn;Computer+Science+Student+%40+RMUTT;Focused+on+Machine+Learning+%26+Model+Training;Currently+building+EVSense+TH" alt="Typing SVG" />
+</p>
+
 ### 👋 About Me
 
 Third-year Computer Science student at **Rajamangala University of Technology Thanyaburi (RMUTT)** focused on **training machine learning models**, working with real-world data, system design, and building practical software applications.
