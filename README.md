@@ -6,7 +6,7 @@
 
 Third-year Computer Science student at **Rajamangala University of Technology Thanyaburi (RMUTT)** focused on **training machine learning models**, working with real-world data, system design, and building practical software applications.
 
-- 🔭 **Currently working on:** **EVSense TH** (Senior Project) — an offline-first Android app for EV energy tracking and ML-based consumption prediction (OMODA C5 EV case study)
+- 🔭 **Currently working on:** **EVSense TH** (Senior Project) — an offline-first Android app for EV energy tracking and ML-based consumption prediction
 - 🎯 **Looking for:** Internship opportunities in **Machine Learning** or **Software Development**
 - 🌱 **Exploring:** XGBoost / LightGBM, Transfer Learning, Domain Adaptation, and FastAPI
 - 🎓 **Certifications & Activities:** AWS Academy Machine Learning Foundations, Python Institute / OpenEDG, Generative AI Hackathon, X Campus
